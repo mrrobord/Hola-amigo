@@ -1,0 +1,14 @@
+Nov 29 02:58:11 web01 sshd[1901]: Accepted publickey for ana from 192.168.56.1 port 50110 ssh2: ED25519 SHA256:k3yF1ng3rpr1ntDeEjemplo
+Nov 29 03:14:07 web01 sshd[2211]: Failed password for root from 203.0.113.45 port 51234 ssh2
+Nov 29 03:14:09 web01 sshd[2211]: Failed password for root from 203.0.113.45 port 51234 ssh2
+Nov 29 03:14:12 web01 sshd[2213]: Failed password for invalid user admin from 203.0.113.45 port 51240 ssh2
+Nov 29 03:14:15 web01 sshd[2215]: Failed password for invalid user test from 203.0.113.45 port 51251 ssh2
+Nov 29 03:14:18 web01 sshd[2217]: Failed password for invalid user oracle from 203.0.113.45 port 51262 ssh2
+Nov 29 03:15:01 web01 CRON[2230]: pam_unix(cron:session): session opened for user root(uid=0) by root(uid=0)
+Nov 29 03:20:44 web01 sshd[2301]: Failed password for juan from 198.51.100.23 port 40022 ssh2
+Nov 29 03:20:47 web01 sshd[2301]: Failed password for juan from 198.51.100.23 port 40022 ssh2
+Nov 29 03:20:51 web01 sshd[2301]: Accepted password for juan from 198.51.100.23 port 40022 ssh2
+Nov 29 03:21:02 web01 sudo:     juan : TTY=pts/1 ; PWD=/home/juan ; USER=root ; COMMAND=/usr/bin/cat /etc/shadow
+Nov 29 03:22:30 web01 sshd[2340]: Failed password for invalid user ubuntu from 203.0.113.99 port 33001 ssh2
+Nov 29 03:22:33 web01 sshd[2342]: Failed password for invalid user pi from 203.0.113.99 port 33010 ssh2
+Nov 29 09:01:15 web01 sshd[3101]: Accepted publickey for ana from 192.168.56.1 port 50412 ssh2: ED25519 SHA256:k3yF1ng3rpr1ntDeEjemplo
